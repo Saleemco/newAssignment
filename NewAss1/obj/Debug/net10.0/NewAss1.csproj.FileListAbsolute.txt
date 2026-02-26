@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\bin\Debug\net10.0\NewAss1.exe
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\bin\Debug\net10.0\NewAss1.deps.json
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\bin\Debug\net10.0\NewAss1.runtimeconfig.json
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\bin\Debug\net10.0\NewAss1.dll
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\bin\Debug\net10.0\NewAss1.pdb
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.AssemblyInfo.cs
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.sourcelink.json
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.dll
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\refint\NewAss1.dll
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.pdb
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\NewAss1.genruntimeconfig.cache
+C:\Users\DELL\Desktop\NewAssignment\NewAss1\obj\Debug\net10.0\ref\NewAss1.dll
